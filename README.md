@@ -6,6 +6,7 @@
 </picture>
 
 <br>
+<br>
 
 <!-- Both pictures follow the viewer's light or dark GitHub theme. The cloud lives on the
      one-commit `cloud` branch, replaced by the daily render, so main does not grow. -->
