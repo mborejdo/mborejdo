@@ -11,8 +11,8 @@
 <!-- Both pictures follow the viewer's light or dark GitHub theme. The cloud lives on the
      one-commit `cloud` branch, replaced by the daily render, so main does not grow. -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/mborejdo/mborejdo/raw/cloud/cloud-dark.svg">
-  <img src="https://github.com/mborejdo/mborejdo/raw/cloud/cloud.svg" alt="Word cloud: Software Architecture, Platform Engineering, Enterprise Integration, System Design, API Design, TypeScript, Rust, AI Agents and more" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/mborejdo/mborejdo/raw/cloud/cloud-dark.jpg">
+  <img src="https://github.com/mborejdo/mborejdo/raw/cloud/cloud.jpg" alt="Word cloud: Software Architecture, Platform Engineering, Enterprise Integration, System Design, API Design, TypeScript, Rust, AI Agents and more" width="100%">
 </picture>
 
 <picture>
