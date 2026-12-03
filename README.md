@@ -1,8 +1,8 @@
 # Hi!
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="card-dark.jpg">
-  <img src="card.jpg" alt="Michael Borejdo - Software architect and fullstack engineer. TypeScript, Rust, AI agents, near Frankfurt." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="card-2-dark.jpg">
+  <img src="card-2.jpg" alt="Michael Borejdo - Software architect and fullstack engineer. TypeScript, Rust, AI agents, near Frankfurt." width="100%">
 </picture>
 
 <br>
