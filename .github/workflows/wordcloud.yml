@@ -1,6 +1,6 @@
-# Renders cloud.toml as static SVG and PNG clouds, plus JPEGs in which 4 of the heaviest words,
-# picked by the seed, glow on HDR screens, once a day with a fresh seed, so the layout reshuffles, and on every change to the
-# word list (or by hand).
+# Renders cloud.toml as static SVG and PNG clouds, plus JPEGs in which 4 of the heaviest
+# words, picked by the seed, glow on HDR screens. Once a day with a fresh seed, so the layout
+# and the shining words change, and on every change to the word list (or by hand).
 # The render replaces the single commit on the orphan `cloud` branch (force-push), so the
 # history never grows; the README links there.
 # Public data only: the word list plus recent public GitHub languages/topics.
