@@ -1,5 +1,6 @@
-# Renders cloud.toml as static SVG and PNG clouds once a day with a fresh seed, so the layout
-# reshuffles, and on every change to the word list (or by hand).
+# Renders cloud.toml as static SVG and PNG clouds, plus JPEGs whose top words glow on HDR
+# screens, once a day with a fresh seed, so the layout reshuffles, and on every change to the
+# word list (or by hand).
 # The render replaces the single commit on the orphan `cloud` branch (force-push), so the
 # history never grows; the README links there.
 # Public data only: the word list plus recent public GitHub languages/topics.
@@ -30,13 +31,14 @@ jobs:
           wordlist: cloud.toml
           out: cloud.svg
           png: "2"
+          hdr: "1"
           seed: ${{ github.run_number }}
           github-user: ${{ github.repository_owner }}
 
       - name: Publish to the cloud branch
         run: |
           git switch --orphan cloud
-          git add -f cloud.svg cloud-dark.svg cloud.png cloud-dark.png
+          git add -f cloud.svg cloud-dark.svg cloud.png cloud-dark.png cloud.jpg cloud-dark.jpg
           git -c user.name="github-actions[bot]" \
               -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
               commit -m "Word cloud"

@@ -67,16 +67,19 @@ soft = "#575e6e"
 [[tier]]
 weight = 10
 colour = "accent"
+shine = 1.0      # glows on HDR screens (--hdr)
 words = [{ text = "Software Architecture", related = ["architecture", "architect"] }]
 
 [[tier]]
 weight = 9.5
 colour = "accent"
+shine = 1.0
 words = ["System Design", "Platform Engineering"]
 
 [[tier]]
 weight = 9
 colour = "sky"
+shine = 0.6
 words = [{ text = "Enterprise Integration", related = ["integration", "integration architecture", "Systems Integration"] }, "API Design"]
 
 [[tier]]
