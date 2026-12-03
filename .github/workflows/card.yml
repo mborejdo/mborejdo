@@ -1,0 +1,44 @@
+# Renders the profile card (card/card.typ) with shine on every change to it, its photo or the
+# fonts: light and dark JPEGs whose halo and subheadline glow on HDR screens, committed next to
+# the source as card/card.jpg and card/card-dark.jpg.
+name: card
+
+on:
+  workflow_dispatch:
+  push:
+    paths: [card/card.typ, card/photo.png, fonts/**, .github/workflows/card.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: card
+  cancel-in-progress: false
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install shine
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v0.3.0 --repo mborejdo/shine --pattern 'shine-x86_64-unknown-linux-gnu.tar.gz' --dir "$RUNNER_TEMP"
+          tar -xzf "$RUNNER_TEMP/shine-x86_64-unknown-linux-gnu.tar.gz" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+
+      - name: Render
+        run: |
+          shine card/card.typ --font-path fonts --width 3200 -o card/card.jpg
+          shine card/card.typ --font-path fonts --width 3200 --input theme=dark -o card/card-dark.jpg
+
+      - name: Commit
+        run: |
+          git add card/card.jpg card/card-dark.jpg
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "card: render"
+          git push
