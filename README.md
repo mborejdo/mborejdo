@@ -1,5 +1,12 @@
 # Hi!
 
+<img src="photo.jpg" alt="Michael Borejdo" width="180" align="left">
+
+**Michael Borejdo** - software architect and fullstack engineer near Frankfurt.
+I build B2B commerce, APIs and AI agents in TypeScript and Rust.
+
+<br clear="left">
+
 <!-- Both pictures follow the viewer's light or dark GitHub theme. The cloud lives on the
      one-commit `cloud` branch, replaced by the daily render, so main does not grow. -->
 <picture>
