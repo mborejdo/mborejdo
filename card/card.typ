@@ -22,7 +22,7 @@
     dir: ttb,
     spacing: 30pt,
     text(font: "Inter Display", weight: "black", size: 104pt)[Michael Borejdo],
-    glow[#text(weight: "bold", size: 46pt, fill: rgb("#0969da"))[Software architect & fullstack engineer]],
+    halo(6)[#glow[#text(weight: "bold", size: 46pt, fill: rgb("#0969da"))[Software architect & fullstack engineer]]],
     text(font: "Fira Code", size: 30pt, fill: rgb("#59636e"))[TypeScript, Rust | B2B commerce, APIs & internal tools],
   ))))
 ]
