@@ -1,5 +1,5 @@
 # Renders the profile card (card/card.typ) with shine on every change to it, its photo or the
-# fonts: light and dark JPEGs whose halo and subheadline glow on HDR screens, committed next to
+# fonts: light and dark JPEGs whose halo around the photo glows on HDR screens, committed next to
 # the source as card/card.jpg and card/card-dark.jpg.
 name: card
 
