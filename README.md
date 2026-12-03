@@ -1,14 +1,10 @@
 # Hi!
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="photo-dark.jpg">
-  <img src="photo.jpg" alt="Michael Borejdo" width="180" align="left">
+  <source media="(prefers-color-scheme: dark)" srcset="card-dark.jpg">
+  <img src="card.jpg" alt="Michael Borejdo - Software architect and fullstack engineer. TypeScript, Rust, AI agents, near Frankfurt." width="100%">
 </picture>
 
-**Michael Borejdo** - software architect and fullstack engineer near Frankfurt.
-I build B2B commerce, APIs and AI agents in TypeScript and Rust.
-
-<br clear="left">
 <br>
 
 <!-- Both pictures follow the viewer's light or dark GitHub theme. The cloud lives on the
