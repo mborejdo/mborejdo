@@ -1,7 +1,7 @@
 // The profile card, rendered by shine (github.com/mborejdo/shine) in CI:
 //   shine card/card.typ --font-path fonts --width 3200 -o card/card.jpg
 //   shine card/card.typ --font-path fonts --width 3200 --input theme=dark -o card/card-dark.jpg
-// #halo and #glow mark what shines.
+// #halo marks what shines: the ring around the photo.
 
 #let dark = sys.inputs.at("theme", default: "light") == "dark"
 #let corner = if dark { rgb("#0d1117") } else { white }
@@ -22,7 +22,7 @@
     dir: ttb,
     spacing: 30pt,
     text(font: "Inter Display", weight: "black", size: 104pt)[Michael Borejdo],
-    halo(6)[#glow[#text(weight: "bold", size: 46pt, fill: rgb("#0969da"))[Software architect & fullstack engineer]]],
+    text(weight: "bold", size: 46pt, fill: rgb("#0969da"))[Software architect & fullstack engineer],
     text(font: "Fira Code", size: 30pt, fill: rgb("#59636e"))[TypeScript, Rust | B2B commerce, APIs & internal tools],
   ))))
 ]
